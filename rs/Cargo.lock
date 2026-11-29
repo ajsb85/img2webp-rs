@@ -578,9 +578,9 @@ dependencies = [
 
 [[package]]
 name = "libwebp-sys"
-version = "0.14.1"
+version = "0.14.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "39f019895d5064a40a6d1e8859d8093c3dfdaee8d4a15fa08c80405a856658f0"
+checksum = "e9f5fb44f18054c7f3ceaab5c75ee33077edc79a25de3420eb8d7efda7b3de0e"
 dependencies = [
  "cc",
  "glob",
